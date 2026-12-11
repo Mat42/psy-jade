@@ -8,7 +8,7 @@ export const ANNEXES_LIST: AnnexeData[] = [
     title: "Qui suis-je ?",
     subtitle: "Psychologue clinicienne à Villefranche-sur-Saône",
     seoTitle: "Qui suis-je ? | Jade Bourloux, Psychologue à Villefranche-sur-Saône",
-    seoDescription: "Découvrez le parcours de Jade Bourloux, psychologue clinicienne diplômée en 2012, formée à l'approche systémique à Villefranche-sur-Saône.",
+    seoDescription: "Découvrez le parcours de Jade Bourloux, psychologue clinicienne diplômée en 2012 et formée à l'approche systémique, au cabinet de Villefranche-sur-Saône.",
     keywords: ["psychologue clinicienne", "Jade Bourloux", "parcours", "Villefranche-sur-Saône", "thérapie systémique", "psychologue 69400"],
     content: `Je suis psychologue clinicienne depuis 2012, et j'accompagne les adultes, les couples, les familles, les aidants ainsi que les professionnels confrontés à des périodes de changement, de souffrance ou de questionnement.
 
@@ -33,7 +33,7 @@ Je suis attachée aux valeurs déontologiques de ma profession, à la confidenti
     title: "Mon approche thérapeutique",
     subtitle: "Psychologie clinique & Thérapie systémique",
     seoTitle: "Mon Approche : Thérapie Systémique | Jade Bourloux Psychologue Villefranche",
-    seoDescription: "Comprendre pour avancer : une approche thérapeutique fondée sur la psychologie clinique et la thérapie systémique à Villefranche-sur-Saône.",
+    seoDescription: "Comprendre pour avancer : une approche thérapeutique fondée sur la psychologie clinique et la thérapie systémique, au cabinet de Villefranche-sur-Saône.",
     keywords: ["thérapie systémique", "psychologie clinique", "approche systémique", "consultation psychologue", "Villefranche-sur-Saône"],
     content: `Chaque personne possède une histoire qui lui est propre. Nos expériences, nos relations, notre environnement familial, social et professionnel façonnent notre manière de vivre les événements et d'y faire face.
 
@@ -62,7 +62,7 @@ Je crois profondément que les difficultés ne définissent pas une personne. El
     title: "Accompagnement des adultes",
     subtitle: "Individuel, couples, familles et parentalité",
     seoTitle: "Psychologue pour Adultes & Couples à Villefranche-sur-Saône | Jade Bourloux",
-    seoDescription: "Consultation psychologique pour adultes et couples à Villefranche-sur-Saône : anxiété, séparation, deuil, deuil périnatal, difficultés relationnelles et parentales.",
+    seoDescription: "Consultation psychologique pour adultes et couples à Villefranche-sur-Saône : anxiété, séparation, deuil, deuil périnatal, difficultés relationnelles.",
     keywords: ["psychologue adultes Villefranche-sur-Saône", "thérapie de couple", "parentalité", "anxiété", "deuil", "burnout personnel"],
     content: `Au cours de notre vie, nous pouvons être confrontés à des événements qui viennent bousculer nos repères. Parfois, ces difficultés s'installent progressivement. D'autres fois, elles surviennent de manière plus soudaine et donnent le sentiment de ne plus savoir comment avancer.
 
@@ -112,7 +112,7 @@ Il n'existe pas de « bonne manière » de vivre ces étapes de vie. Chacun les 
     title: "Travail, souffrance professionnelle et transitions de carrière",
     subtitle: "Burn-out, perte de sens, surcharge et transitions professionnelles",
     seoTitle: "Souffrance au Travail & Burn-out | Psychologue Villefranche-sur-Saône",
-    seoDescription: "Accompagnement psychologique en souffrance au travail, burn-out, harcèlement, stress chronique et réorientation de carrière à Villefranche-sur-Saône.",
+    seoDescription: "Accompagnement psychologique en souffrance au travail, burn-out, harcèlement, stress chronique et réorientation de carrière à Villefranche-sur-Saône (69400).",
     keywords: ["burn-out Villefranche-sur-Saône", "épuisement professionnel", "souffrance au travail", "psychologue du travail", "reconversion"],
     content: `Le travail occupe une place importante dans nos vies. Il peut être source d'épanouissement, de reconnaissance et de satisfaction. Mais il peut également devenir un lieu de tensions, d'épuisement, de perte de sens ou de conflits.
 

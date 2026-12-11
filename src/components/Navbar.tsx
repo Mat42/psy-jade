@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Calendar } from 'lucide-react';
 import { CABINET_INFO } from '../data';
-import logoImage from '../assets/images/logo.jpeg';
+import logoImage from '../assets/images/logo.webp';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -85,7 +85,7 @@ export default function Navbar() {
               className="flex-shrink-0"
               aria-label="Retour à l'accueil"
             >
-              <img src={logoImage} alt="Logo Jade Bourloux" className="w-12 h-12 object-contain rounded-full" />
+              <img src={logoImage} alt="Logo Jade Bourloux" width={48} height={48} className="w-12 h-12 object-contain rounded-full" />
             </a>
             <div className="flex flex-col">
               <a 
