@@ -23,7 +23,7 @@ const PAGES = [
     title: 'Qui suis-je ?',
     subtitle: 'Psychologue clinicienne à Villefranche-sur-Saône',
     seoTitle: 'Qui suis-je ? | Jade Bourloux, Psychologue à Villefranche-sur-Saône',
-    seoDescription: "Découvrez le parcours de Jade Bourloux, psychologue clinicienne diplômée en 2012, formée à l'approche systémique à Villefranche-sur-Saône.",
+    seoDescription: "Découvrez le parcours de Jade Bourloux, psychologue clinicienne diplômée en 2012 et formée à l'approche systémique, au cabinet de Villefranche-sur-Saône.",
     paragraphs: [
       "Je suis psychologue clinicienne depuis 2012, et j'accompagne les adultes, les couples, les familles, les aidants ainsi que les professionnels confrontés à des périodes de changement, de souffrance ou de questionnement.",
       "Au cours de mon parcours, j'ai exercé au sein de différentes structures médico-sociales et hospitalières (service d'oncologie, EHPAD, accueils de jour, résidences autonomie). Cette expérience m'a permis d'accompagner les personnes face à des situations de vulnérabilité, aux enjeux du vieillissement, de la perte d'autonomie, de la maladie ou du deuil, ainsi que leurs proches, souvent confrontés à des décisions difficiles et à une profonde charge émotionnelle.",
@@ -42,7 +42,7 @@ const PAGES = [
     title: 'Mon approche thérapeutique',
     subtitle: 'Psychologie clinique & Thérapie systémique',
     seoTitle: 'Mon Approche : Thérapie Systémique | Jade Bourloux Psychologue Villefranche',
-    seoDescription: 'Comprendre pour avancer : une approche fondée sur la psychologie clinique et la thérapie systémique à Villefranche-sur-Saône.',
+    seoDescription: 'Comprendre pour avancer : une approche thérapeutique fondée sur la psychologie clinique et la thérapie systémique, au cabinet de Villefranche-sur-Saône.',
     paragraphs: [
       "Chaque personne possède une histoire qui lui est propre. Nos expériences, nos relations, notre environnement familial, social et professionnel façonnent notre manière de vivre les événements et d'y faire face.",
       "C'est pourquoi je m'appuie sur la psychologie clinique couplée avec l'approche systémique.",
@@ -97,7 +97,7 @@ const PAGES = [
     title: 'Travail, souffrance professionnelle et transitions de carrière',
     subtitle: 'Burn-out, perte de sens, surcharge et transitions professionnelles',
     seoTitle: 'Souffrance au Travail & Burn-out | Psychologue Villefranche-sur-Saône',
-    seoDescription: 'Accompagnement en souffrance au travail, burn-out, harcèlement, stress chronique et réorientation de carrière à Villefranche-sur-Saône.',
+    seoDescription: 'Accompagnement psychologique en souffrance au travail, burn-out, harcèlement, stress chronique et réorientation de carrière à Villefranche-sur-Saône (69400).',
     paragraphs: [
       "Le travail occupe une place importante dans nos vies. Il peut être source d'épanouissement, de reconnaissance et de satisfaction. Mais il peut également devenir un lieu de tensions, d'épuisement, de perte de sens ou de conflits.",
       "Lorsqu'une difficulté professionnelle s'installe, elle dépasse souvent le cadre du travail. Elle peut avoir des répercussions sur la vie familiale, le sommeil, la santé, la confiance en soi ou les relations avec les autres.",
@@ -133,7 +133,7 @@ const PAGES = [
     title: 'Accompagnement des adolescents',
     subtitle: 'Un espace pour pouvoir parler… même quand on ne sait pas quoi dire.',
     seoTitle: 'Psychologue pour Adolescents à Villefranche-sur-Saône | Jade Bourloux',
-    seoDescription: 'Consultation psychologique pour adolescents et accompagnement parental à Villefranche-sur-Saône : mal-être, anxiété, relations, confiance en soi.',
+    seoDescription: 'Consultation psychologique pour adolescents et accompagnement parental à Villefranche-sur-Saône : mal-être, anxiété, relations, émotions et confiance en soi.',
     paragraphs: [
       "L’adolescence est une période particulière, entre l’enfance et l’âge adulte. Le corps change, les relations évoluent, les attentes se multiplient et les questions sur soi, sur les autres et sur l’avenir prennent parfois beaucoup de place.",
       "Pour certains adolescents, cette période se traverse facilement. Pour d’autres, elle peut être source de doutes, de tensions ou de souffrance.",
@@ -316,6 +316,8 @@ PAGES.forEach((page) => {
   } else {
     pageHtml = pageHtml.replace('</head>', `  <meta property="og:url" content="${pageCanonicalUrl}" />\n</head>`);
   }
+
+  pageHtml = pageHtml.replace(/<meta\s+property="twitter:url"\s+content="[^"]*"\s*\/?>/i, `<meta property="twitter:url" content="${pageCanonicalUrl}" />`);
 
   // Update Twitter Title & Description
   pageHtml = pageHtml.replace(/<meta\s+property="twitter:title"\s+content="[^"]*"/i, `<meta property="twitter:title" content="${escapeHtml(page.seoTitle)}"`);

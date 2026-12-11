@@ -1,7 +1,7 @@
 import React from 'react';
 import { Calendar, Phone, Shield, MapPin, Award } from 'lucide-react';
 import { CABINET_INFO } from '../data';
-import therapyOfficeImg from '../assets/images/cabinet.jpeg';
+import therapyOfficeImg from '../assets/images/cabinet.webp';
 
 interface HeroProps {
   onScrollToSection: (sectionId: string) => void;
@@ -66,7 +66,7 @@ export default function Hero({ onScrollToSection }: HeroProps) {
                   <Shield className="w-4 h-4" />
                 </div>
                 <div>
-                  <h4 className="font-sans text-xs font-semibold text-brand-charcoal uppercase tracking-wider">Secret Professionnel</h4>
+                  <p className="font-sans text-xs font-semibold text-brand-charcoal uppercase tracking-wider">Secret Professionnel</p>
                   <p className="font-sans text-[11px] text-brand-charcoal/60 mt-0.5">Code de Déontologie national</p>
                 </div>
               </div>
@@ -76,7 +76,7 @@ export default function Hero({ onScrollToSection }: HeroProps) {
                   <MapPin className="w-4 h-4" />
                 </div>
                 <div>
-                  <h4 className="font-sans text-xs font-semibold text-brand-charcoal uppercase tracking-wider">Cabinet</h4>
+                  <p className="font-sans text-xs font-semibold text-brand-charcoal uppercase tracking-wider">Cabinet</p>
                   <p className="font-sans text-[11px] text-brand-charcoal/60 mt-0.5">À Villefranche-sur-Saône</p>
                 </div>
               </div>
@@ -86,7 +86,7 @@ export default function Hero({ onScrollToSection }: HeroProps) {
                   <Award className="w-4 h-4" />
                 </div>
                 <div>
-                  <h4 className="font-sans text-xs font-semibold text-brand-charcoal uppercase tracking-wider">N° RPPS</h4>
+                  <p className="font-sans text-xs font-semibold text-brand-charcoal uppercase tracking-wider">N° RPPS</p>
                   <p className="font-sans text-[11px] text-brand-charcoal/60 mt-0.5">10112203913</p>
                 </div>
               </div>
@@ -128,6 +128,8 @@ export default function Hero({ onScrollToSection }: HeroProps) {
                 src={therapyOfficeImg}
                 alt="Cabinet de psychologie de Jade Bourloux à Villefranche-sur-Saône - Fauteuils chaleureux et lumière naturelle"
                 className="w-full h-full object-cover transform hover:scale-102 transition-transform duration-700"
+                width={1200}
+                height={1600}
                 referrerPolicy="no-referrer"
                 fetchPriority="high"
               />

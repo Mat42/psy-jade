@@ -1,6 +1,6 @@
 import { CheckCircle2, Award, BookOpen, Quote, ArrowRight } from 'lucide-react';
 import { CABINET_INFO } from '../data';
-import profileImage from '../assets/images/profile.jpeg';
+import profileImage from '../assets/images/profile.webp';
 
 export default function About() {
   return (
@@ -21,7 +21,11 @@ export default function About() {
               <div className="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-lg border-4 border-white bg-brand-cream/30">
                 <img 
                   src={profileImage} 
-                  alt="Portrait Jade Bourloux" 
+                  alt="Portrait Jade Bourloux"
+                  width={900}
+                  height={1230}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover transform hover:scale-102 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-brand-charcoal/5 pointer-events-none"></div>
