@@ -106,16 +106,7 @@ export default function AnnexePage({ id }: AnnexePageProps) {
           "description": data.seoDescription,
           "url": pageCanonicalUrl,
           "inLanguage": "fr-FR",
-          "about": {
-            "@type": "MedicalCondition",
-            "name": data.title
-          },
-          "author": {
-            "@type": "Person",
-            "name": CABINET_INFO.name,
-            "jobTitle": CABINET_INFO.title,
-            "identifier": CABINET_INFO.rpps
-          }
+          "author": { "@id": "https://www.jadebourloux.fr/#jade-bourloux" }
         }
       ]
     };

@@ -283,12 +283,7 @@ PAGES.forEach((page) => {
         "description": page.seoDescription,
         "url": pageCanonicalUrl,
         "inLanguage": "fr-FR",
-        "author": {
-          "@type": "Person",
-          "name": "Jade Bourloux",
-          "jobTitle": "Psychologue clinicienne",
-          "identifier": "10112203913"
-        }
+        "author": { "@id": "https://www.jadebourloux.fr/#jade-bourloux" }
       }
     ]
   };
