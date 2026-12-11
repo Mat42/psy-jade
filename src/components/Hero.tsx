@@ -45,6 +45,9 @@ export default function Hero({ onScrollToSection }: HeroProps) {
             </div>
 
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-5xl font-normal text-brand-teal leading-[1.1] tracking-tight">
+              <span className="block font-sans text-base sm:text-lg font-medium text-brand-charcoal/80 tracking-normal mb-3">
+                Jade Bourloux, psychologue à Villefranche-sur-Saône
+              </span>{' '}
               Comprendre les liens, <span className="italic text-brand-sage font-medium font-serif">accompagner les changements.</span>
             </h1>
 
